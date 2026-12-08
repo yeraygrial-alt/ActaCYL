@@ -71,3 +71,9 @@ Esta beta guarda datos en el almacenamiento local del navegador (`localStorage`)
 ## Antes de un piloto federativo
 
 Realizar pruebas funcionales en Android/iOS y con árbitros; contrastar cada flujo con el reglamento y las bases de competición vigentes; revisar protección de datos, seguridad, conservación y acceso a actas; y obtener autorización federativa.
+
+## Beta 0.9.3 — registro de acciones táctil
+
+El panel de acciones se ha rediseñado para que el árbitro pueda registrar acciones con toques, sin escribir durante el partido. Selecciona una acción, el equipo y las opciones disponibles. Las sustituciones se registran seleccionando el dorsal que sale y el dorsal que entra; sanciones, incidencias, lesiones y retrasos utilizan opciones predefinidas. El texto libre queda reservado a las observaciones generales del acta, fuera del flujo rápido de acciones.
+
+Para probar la versión nueva después de actualizar GitHub Pages, recarga la página. Si se había instalado como PWA, puede ser necesario cerrar y volver a abrir la aplicación para que el service worker descargue la nueva caché.
