@@ -1,4 +1,4 @@
-# ActaCYL · Beta 0.9
+# ActaCYL · Beta 0.9.1
 
 Prototipo web instalable (PWA) para la gestión de actas de voleibol 6x6 y minivoley 4x4 (benjamín y alevín).
 
@@ -14,12 +14,21 @@ Prototipo web instalable (PWA) para la gestión de actas de voleibol 6x6 y miniv
 ## Funcionalidades incluidas
 
 - Configuración de encuentro, equipos, plantillas, oficiales y datos de partido.
-- Modalidad de voleibol 6x6 y minivoley 4x4.
+- Selector de disciplina: voleibol 6x6 o minivoley 4x4.
 - Minivoley: un zaguero (posición 1), tres delanteros (4, 3 y 2) y rotación 1 → 4 → 3 → 2 → 1.
-- Marcador, sets, registro de acciones, deshacer, firmas dibujadas, impresión y exportación/importación JSON.
+- Marcador, sets, registro de acciones por equipo y deshacer. Las sustituciones permiten seleccionar el dorsal que sale y el que entra; el sistema comprueba plantilla y alineación y actualiza la posición. Sanciones, incidencias, lesiones y retrasos permiten asociar un dorsal y describir el motivo. Los tiempos muertos se registran para el equipo seleccionado.
+- Firmas dibujadas, impresión y exportación/importación JSON.
 - Voleibol 6x6: set decisivo al mejor de cinco, quinto set a 15 y cambio de campo cuando un equipo llega a 8.
 - Minivoley 4x4: set decisivo configurado como tercer set a 15 y cambio de campo cuando un equipo llega a 8.
 - Los demás sets están configurados provisionalmente a 25 puntos, con diferencia de dos. Confirmar siempre las bases de cada competición.
+
+## Registro de acciones
+
+En la pestaña Partido, elige el tipo de acción y el equipo implicado. Los campos se adaptan al tipo seleccionado:
+
+- **Sustitución:** dorsal que sale y dorsal que entra. El jugador que sale debe estar en pista y el que entra debe estar en la plantilla y fuera de pista.
+- **Tiempo muerto:** equipo solicitante y observación opcional.
+- **Sanción, incidencia, lesión o retraso:** equipo, dorsal implicado opcional y detalle/motivo.
 
 ## Probar en local
 
