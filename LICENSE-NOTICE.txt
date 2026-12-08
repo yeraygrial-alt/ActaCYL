@@ -1,0 +1,3 @@
+ActaCYL - aviso de licencia
+
+Este paquete se entrega como prototipo para evaluación y pruebas. No se concede aquí una licencia de redistribución, explotación comercial ni uso oficial federativo. Antes de publicar el repositorio como código abierto, la persona/entidad titular del proyecto debe elegir y añadir una licencia adecuada y confirmar los derechos sobre todos los contenidos.
