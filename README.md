@@ -1,4 +1,4 @@
-# ActaCYL · Beta 0.9.1
+# ActaCYL · Beta 0.9.2
 
 Prototipo web instalable (PWA) para la gestión de actas de voleibol 6x6 y minivoley 4x4 (benjamín y alevín).
 
@@ -15,7 +15,7 @@ Prototipo web instalable (PWA) para la gestión de actas de voleibol 6x6 y miniv
 
 - Configuración de encuentro, equipos, plantillas, oficiales y datos de partido.
 - Selector de disciplina: voleibol 6x6 o minivoley 4x4.
-- Minivoley: un zaguero (posición 1), tres delanteros (4, 3 y 2) y rotación 1 → 4 → 3 → 2 → 1.
+- Minivoley: un zaguero (zona 1), tres delanteros (zonas 4, 3 y 2) y rotación 1 → 4 → 3 → 2 → 1.
 - Marcador, sets, registro de acciones por equipo y deshacer. Las sustituciones permiten seleccionar el dorsal que sale y el que entra; el sistema comprueba plantilla y alineación y actualiza la posición. Sanciones, incidencias, lesiones y retrasos permiten asociar un dorsal y describir el motivo. Los tiempos muertos se registran para el equipo seleccionado.
 - Firmas dibujadas, impresión y exportación/importación JSON.
 - Voleibol 6x6: set decisivo al mejor de cinco, quinto set a 15 y cambio de campo cuando un equipo llega a 8.
@@ -23,6 +23,10 @@ Prototipo web instalable (PWA) para la gestión de actas de voleibol 6x6 y miniv
 - Los demás sets están configurados provisionalmente a 25 puntos, con diferencia de dos. Confirmar siempre las bases de cada competición.
 
 ## Registro de acciones
+
+La interfaz utiliza un flujo por pasos: primero se selecciona una acción mediante tarjetas; después se elige el equipo y se muestran únicamente los campos necesarios. En sustituciones, los selectores separan jugadores que están en pista de los disponibles en banquillo.
+
+
 
 En la pestaña Partido, elige el tipo de acción y el equipo implicado. Los campos se adaptan al tipo seleccionado:
 

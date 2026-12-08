@@ -8,3 +8,11 @@
 - Tiempos muertos: selección del equipo solicitante y observación opcional.
 - Mejora visual del encabezado, pestañas, tarjetas y panel de acciones, con adaptación a móvil.
 - Actualización de caché del service worker para evitar servir archivos antiguos tras publicar.
+
+
+## Beta 0.9.2
+- El marcador y los botones de punto muestran los nombres introducidos para cada equipo y se actualizan al editar los datos.
+- Corregida la identificación visual de zonas delanteras y zagueras en 6x6 y minivoley 4x4.
+- Rediseñado el registro de acciones con selección por tarjetas y formulario contextual por pasos.
+- En sustituciones, los selectores distinguen jugadores en pista y jugadores disponibles.
+- Actualizada la caché PWA para forzar la descarga de esta versión.
